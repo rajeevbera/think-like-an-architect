@@ -27,7 +27,13 @@ That choice creates a new responsibility. Someone needs to notice when the oldes
 ## Latest articles
 
 <!-- posts:start -->
-[Browse the blog](https://rajeevbera.com/articles)
+- 25 Dec 2026 · <a href="https://rajeevbera.com/think-like-an-architect">Think Like an Architect: My 2027 Goal</a>
+
+## Browse by topic
+
+- [Software Architecture (1)](articles/README.md#topic-software-architecture)
+
+[Full index (1 article)](articles/README.md)
 <!-- posts:end -->
 
 ## Use this in your next review

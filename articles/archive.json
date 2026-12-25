@@ -1,1 +1,14 @@
-{}
+{
+  "https://rajeevbera.com/think-like-an-architect": {
+    "category": "Software Architecture",
+    "cover": "https://rajeevbera.com/media/think-like-an-architect/blueprint.jpg-800.webp",
+    "date": "2026-12-25T00:00:00+00:00",
+    "guid": "https://rajeevbera.com/think-like-an-architect",
+    "tags": [
+      "Architectural Thinking",
+      "System Design",
+      "Technical Leadership"
+    ],
+    "title": "Think Like an Architect: My 2027 Goal"
+  }
+}
